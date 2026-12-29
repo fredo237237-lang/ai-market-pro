@@ -1,0 +1,6 @@
+{
+  "name": "DIGITAL MARKET PRO",
+  "description": "Plateforme e-commerce numérique haut de gamme accessible au Cameroun et à l'international : formations, ebooks, templates, logiciels, outils IA, abonnements et services digitaux avec paiement MTN Mobile Money, Orange Money, Visa et Mastercard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
